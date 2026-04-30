@@ -1,0 +1,86 @@
+sintoma,especialista
+me duele la cabeza,neurologo
+tengo dolor fuerte en la cabeza,neurologo
+me late la cabeza cuando estudio,neurologo
+dolor de cabeza constante,neurologo
+me mareo y me duele la cabeza,neurologo
+siento presión en la cabeza,neurologo
+dolor en la nuca y cabeza,neurologo
+me duele la cabeza al despertar,neurologo
+tengo migraña intensa,neurologo
+veo borroso y me duele la cabeza,neurologo
+
+me duele el pecho,cardiologo
+tengo presión en el pecho,cardiologo
+dolor en el pecho al caminar,cardiologo
+me falta el aire y me duele el pecho,cardiologo
+siento opresión en el pecho,cardiologo
+dolor en el corazón,cardiologo
+palpitaciones fuertes,cardiologo
+me agito rápido al subir escaleras,cardiologo
+dolor en el pecho al respirar,cardiologo
+siento latidos irregulares,cardiologo
+
+tengo ardor en el estomago,gastroenterologo
+dolor estomacal después de comer,gastroenterologo
+me duele el estomago constantemente,gastroenterologo
+acidez frecuente,gastroenterologo
+nauseas después de comer,gastroenterologo
+dolor abdominal,gastroenterologo
+me siento lleno rápido,gastroenterologo
+tengo gastritis,gastroenterologo
+me duele el estomago en la noche,gastroenterologo
+tengo reflujo,gastroenterologo
+
+me pica la piel,dermatologo
+tengo manchas rojas en la piel,dermatologo
+erupción en la piel,dermatologo
+piel irritada,dermatologo
+me salieron granos,dermatologo
+picazón constante,dermatologo
+tengo sarpullido,dermatologo
+piel seca y agrietada,dermatologo
+manchas oscuras en la piel,dermatologo
+me arde la piel,dermatologo
+
+me duele la rodilla,traumatologo
+dolor en la rodilla al correr,traumatologo
+me lastime el tobillo,traumatologo
+dolor en las articulaciones,traumatologo
+me duele el hombro al moverlo,traumatologo
+lesión en la pierna,traumatologo
+me duele la espalda baja,traumatologo
+dolor muscular,traumatologo
+me torci el pie,traumatologo
+dolor en el brazo,traumatologo
+
+tengo fiebre,medico_general
+me siento mal en general,medico_general
+debilidad en el cuerpo,medico_general
+cansancio extremo,medico_general
+malestar general,medico_general
+tengo escalofrios,medico_general
+me siento enfermo,medico_general
+dolor leve en todo el cuerpo,medico_general
+no tengo energia,medico_general
+me siento raro,medico_general
+
+# 🔥 VARIACIONES REALES (IMPORTANTE)
+
+me duele mucho la cabeza cuando uso la computadora,neurologo
+tengo dolor en el pecho cuando hago ejercicio,cardiologo
+me arde el estomago despues de comer grasa,gastroenterologo
+me pica la piel en la noche,dermatologo
+me duele la rodilla al subir escaleras,traumatologo
+
+me duele la cabesa,neurologo
+dolor en el pesho,cardiologo
+ardor en el estomago fuerte,gastroenterologo
+manchas en la piel que pican,dermatologo
+me duele la rodila,traumatologo
+
+tengo dolor en la cabeza y mareo,neurologo
+me duele el pecho y me falta el aire,cardiologo
+dolor en el estomago con nausea,gastroenterologo
+picazon y erupcion en la piel,dermatologo
+dolor en la pierna y rodilla,traumatologo

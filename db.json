@@ -1,0 +1,53 @@
+{
+  "citas": [
+    {
+      "doctor": "Dr. S\u00e1nchez",
+      "hora": "13:00",
+      "paciente": "Paciente",
+      "especialidad": "cardiologo"
+    },
+    {
+      "doctor": "Dr. S\u00e1nchez",
+      "hora": "13:00",
+      "paciente": "Paciente",
+      "especialidad": "cardiologo"
+    },
+    {
+      "doctor": "Dr. P\u00e9rez",
+      "hora": "09:00",
+      "paciente": "Paciente",
+      "especialidad": "neurologo"
+    },
+    {
+      "doctor": "Dr. S\u00e1nchez",
+      "hora": "13:00",
+      "paciente": "Paciente",
+      "especialidad": "cardiologo"
+    },
+    {
+      "doctor": "Dr. S\u00e1nchez",
+      "hora": "13:00",
+      "paciente": "Paciente",
+      "especialidad": "cardiologo"
+    },
+    {
+      "doctor": "Dr. P\u00e9rez",
+      "hora": "09:00",
+      "paciente": "david",
+      "especialidad": "neurologo"
+    },
+    {
+      "doctor": "Dr. P\u00e9rez",
+      "hora": "09:00",
+      "paciente": "Paciente",
+      "especialidad": "neurologo"
+    },
+    {
+      "doctor": "Dr. P\u00e9rez",
+      "hora": "09:00",
+      "paciente": "Paciente",
+      "especialidad": "neurologo"
+    }
+  ],
+  "usuarios": {}
+}
